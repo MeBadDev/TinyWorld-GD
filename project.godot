@@ -14,6 +14,10 @@ config/name="TinyWorld"
 config/features=PackedStringArray("4.4", "GL Compatibility")
 config/icon="res://assets/icon.svg"
 
+[autoload]
+
+Chunk="*res://assets/scripts/Chunk.gd"
+
 [display]
 
 window/size/viewport_width=1920
@@ -21,6 +25,10 @@ window/size/viewport_height=1080
 window/stretch/mode="viewport"
 window/stretch/aspect="expand"
 window/stretch/scale_mode="integer"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/godot_super-wakatime/plugin.cfg")
 
 [input]
 

@@ -200,4 +200,4 @@ position = Vector2(0, 1.5)
 shape = SubResource("RectangleShape2D_jawt3")
 
 [node name="Camera2D" type="Camera2D" parent="."]
-zoom = Vector2(3, 3)
+zoom = Vector2(4, 4)
